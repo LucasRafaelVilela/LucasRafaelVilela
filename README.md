@@ -1,5 +1,9 @@
 # Hi 👋, I'm Lucas Rafael! :D
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lucas%20Welazkez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-welazkez-5b902632b)
+
+💼 **Connect with me on [LinkedIn](https://www.linkedin.com/in/lucas-welazkez-5b902632b)** — Full-Stack Developer | TypeScript & Next.js | APIs, Integrations and AI Automation | Remote & Freelance
+
 ## 🚀 About Me
 
 I'm a **software developer focused on web systems**, working mainly with **PHP 7.4, MySQL and CodeIgniter 3**.  
