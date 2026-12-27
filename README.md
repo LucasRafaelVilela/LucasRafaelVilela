@@ -126,10 +126,15 @@ My goal is to understand not only **"how to implement something"**, but also **"
 ## 📈 GitHub Stats
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasRafaelVilela&layout=compact&theme=tokyonight" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=LucasRafaelVilela&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasRafaelVilela&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
-> These stats are generated automatically from my GitHub repositories.
+<p align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=LucasRafaelVilela&theme=tokyo-night&hide_border=true" />
+</p>
+
+> Stats generated automatically from my public GitHub repositories and activity.
 
 ---
 
