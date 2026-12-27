@@ -126,8 +126,8 @@ My goal is to understand not only **"how to implement something"**, but also **"
 ## 📈 GitHub Stats
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=LucasRafaelVilela&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasRafaelVilela&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasRafaelVilela&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+  <img height="200" src="https://github-readme-stats.vercel.app/api?username=LucasRafaelVilela&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="left">
